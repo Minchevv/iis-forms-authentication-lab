@@ -1,0 +1,9 @@
+evidence-private/
+*.cookies
+lab-cookies.txt
+attack-response.html
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.log
